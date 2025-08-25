@@ -1,5 +1,4 @@
 import type { PlanWithCarrier } from "@shared/schema";
-import { trackEvent } from "@/lib/analytics";
 
 interface PlanCardProps {
   plan: PlanWithCarrier;
@@ -7,9 +6,6 @@ interface PlanCardProps {
 
 export default function PlanCard({ plan }: PlanCardProps) {
   const handleAffiliateClick = async () => {
-    // Track affiliate click with analytics
-    trackEvent('affiliate_click', 'engagement', plan.carrier.name);
-    
     try {
       await fetch('/api/affiliate/track', {
         method: 'POST',

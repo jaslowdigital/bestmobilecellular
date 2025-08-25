@@ -86,10 +86,10 @@ export default function PlanCard({ plan }: PlanCardProps) {
         <h4 className="font-medium text-white mb-2">What's Included:</h4>
         <ul className="space-y-1 text-sm text-slate-300">
           <li><i className="fas fa-check text-green-400 mr-2"></i>{plan.dataAmount} data</li>
-          {plan.features.map((feature, index) => (
+          {plan.features?.map((feature, index) => (
             <li key={index}><i className="fas fa-check text-green-400 mr-2"></i>{feature}</li>
           ))}
-          {plan.restrictions.map((restriction, index) => (
+          {plan.restrictions?.map((restriction, index) => (
             <li key={index}><i className="fas fa-info text-blue-400 mr-2"></i>{restriction}</li>
           ))}
         </ul>

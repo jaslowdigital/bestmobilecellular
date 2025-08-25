@@ -15,16 +15,16 @@ export default function Header() {
           </div>
           
           <nav className="hidden md:flex space-x-8">
-            <a href="#plans" className="text-slate-300 hover:text-white transition-colors" data-testid="link-plans">
+            <a href="/plans" className="text-slate-300 hover:text-white transition-colors" data-testid="link-plans">
               Plans
             </a>
-            <a href="#carriers" className="text-slate-300 hover:text-white transition-colors" data-testid="link-carriers">
+            <a href="/carriers" className="text-slate-300 hover:text-white transition-colors" data-testid="link-carriers">
               Carriers
             </a>
-            <a href="#coverage" className="text-slate-300 hover:text-white transition-colors" data-testid="link-coverage">
+            <a href="/coverage" className="text-slate-300 hover:text-white transition-colors" data-testid="link-coverage">
               Coverage
             </a>
-            <a href="#compare" className="text-slate-300 hover:text-white transition-colors" data-testid="link-compare">
+            <a href="/compare" className="text-slate-300 hover:text-white transition-colors" data-testid="link-compare">
               Compare
             </a>
           </nav>
@@ -42,16 +42,16 @@ export default function Header() {
         {isMobileMenuOpen && (
           <div className="md:hidden py-4 border-t border-slate-700">
             <nav className="flex flex-col space-y-4">
-              <a href="#plans" className="text-slate-300 hover:text-white transition-colors">
+              <a href="/plans" className="text-slate-300 hover:text-white transition-colors">
                 Plans
               </a>
-              <a href="#carriers" className="text-slate-300 hover:text-white transition-colors">
+              <a href="/carriers" className="text-slate-300 hover:text-white transition-colors">
                 Carriers
               </a>
-              <a href="#coverage" className="text-slate-300 hover:text-white transition-colors">
+              <a href="/coverage" className="text-slate-300 hover:text-white transition-colors">
                 Coverage
               </a>
-              <a href="#compare" className="text-slate-300 hover:text-white transition-colors">
+              <a href="/compare" className="text-slate-300 hover:text-white transition-colors">
                 Compare
               </a>
             </nav>

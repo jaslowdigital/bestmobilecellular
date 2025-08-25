@@ -87,7 +87,7 @@ export default function CoverageSection() {
                 bgColor: 'bg-blue-500'
               },
             ].map((network) => {
-              const coverageLevel = getCoverageLevel(network.coverage);
+              const coverageLevel = getCoverageLevel(network.coverage || 0);
               return (
                 <div key={network.name} className="bg-slate-800 rounded-lg p-6 border border-slate-700">
                   <div className="flex items-center justify-between mb-4">
@@ -112,7 +112,7 @@ export default function CoverageSection() {
                     <div className="flex justify-between">
                       <span className="text-slate-400">4G LTE:</span>
                       <span className="text-green-400">
-                        {Math.min(99, network.coverage + 5)}%
+                        {Math.min(99, (network.coverage || 0) + 5)}%
                       </span>
                     </div>
                     <div className="flex justify-between">

@@ -356,7 +356,17 @@ export class MemStorage implements IStorage {
 
   async createCarrier(insertCarrier: InsertCarrier): Promise<Carrier> {
     const id = randomUUID();
-    const carrier: Carrier = { ...insertCarrier, id };
+    const carrier: Carrier = { 
+      ...insertCarrier, 
+      id,
+      hostNetwork: insertCarrier.hostNetwork ?? null,
+      description: insertCarrier.description ?? null,
+      website: insertCarrier.website ?? null,
+      affiliateUrl: insertCarrier.affiliateUrl ?? null,
+      commission: insertCarrier.commission ?? null,
+      logo: insertCarrier.logo ?? null,
+      networkColor: insertCarrier.networkColor ?? null
+    };
     this.carriers.set(id, carrier);
     return carrier;
   }
@@ -388,7 +398,19 @@ export class MemStorage implements IStorage {
 
   async createPlan(insertPlan: InsertWirelessPlan): Promise<WirelessPlan> {
     const id = randomUUID();
-    const plan: WirelessPlan = { ...insertPlan, id };
+    const plan: WirelessPlan = {
+      ...insertPlan,
+      id,
+      originalPrice: insertPlan.originalPrice ?? null,
+      isUnlimited: insertPlan.isUnlimited ?? null,
+      features: insertPlan.features ?? null,
+      restrictions: insertPlan.restrictions ?? null,
+      promotionalNote: insertPlan.promotionalNote ?? null,
+      contractRequired: insertPlan.contractRequired ?? null,
+      contractLength: insertPlan.contractLength ?? null,
+      isPromotional: insertPlan.isPromotional ?? null,
+      priority: insertPlan.priority ?? null
+    };
     this.plans.set(id, plan);
     return plan;
   }
@@ -474,7 +496,13 @@ export class MemStorage implements IStorage {
 
   async createRegion(insertRegion: InsertRegion): Promise<Region> {
     const id = randomUUID();
-    const region: Region = { ...insertRegion, id };
+    const region: Region = {
+      ...insertRegion,
+      id,
+      verizonCoverage: insertRegion.verizonCoverage ?? null,
+      tmobileCoverage: insertRegion.tmobileCoverage ?? null,
+      attCoverage: insertRegion.attCoverage ?? null
+    };
     this.regions.set(insertRegion.zipCode, region);
     return region;
   }
@@ -485,7 +513,7 @@ export class MemStorage implements IStorage {
     const existing = this.affiliateTracking.get(key);
     
     if (existing) {
-      existing.clickCount++;
+      existing.clickCount = (existing.clickCount || 0) + 1;
       existing.lastClicked = new Date().toISOString();
     } else {
       const id = randomUUID();

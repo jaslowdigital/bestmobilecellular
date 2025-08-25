@@ -15,22 +15,22 @@ export default function Footer() {
             <h4 className="font-medium mb-4">Quick Links</h4>
             <ul className="space-y-2 text-sm text-slate-400">
               <li>
-                <a href="#plans" className="hover:text-white transition-colors" data-testid="link-footer-plans">
+                <a href="/plans" className="hover:text-white transition-colors" data-testid="link-footer-plans">
                   Best Plans
                 </a>
               </li>
               <li>
-                <a href="#carriers" className="hover:text-white transition-colors" data-testid="link-footer-carriers">
+                <a href="/carriers" className="hover:text-white transition-colors" data-testid="link-footer-carriers">
                   Carrier Guide
                 </a>
               </li>
               <li>
-                <a href="#coverage" className="hover:text-white transition-colors" data-testid="link-footer-coverage">
+                <a href="/coverage" className="hover:text-white transition-colors" data-testid="link-footer-coverage">
                   Coverage Map
                 </a>
               </li>
               <li>
-                <a href="#compare" className="hover:text-white transition-colors" data-testid="link-footer-compare">
+                <a href="/compare" className="hover:text-white transition-colors" data-testid="link-footer-compare">
                   Plan Comparison
                 </a>
               </li>
@@ -66,7 +66,7 @@ export default function Footer() {
                 <a href="#" className="hover:text-white transition-colors">Network Comparison</a>
               </li>
               <li>
-                <a href="#" className="hover:text-white transition-colors">Contact Us</a>
+                <a href="/contact" className="hover:text-white transition-colors">Contact Us</a>
               </li>
             </ul>
           </div>
@@ -74,8 +74,8 @@ export default function Footer() {
         <div className="border-t border-slate-700 mt-8 pt-8 text-center text-sm text-slate-400">
           <p>
             &copy; 2025 WirelessCracked.com. All rights reserved. |{' '}
-            <a href="#" className="hover:text-white transition-colors">Privacy Policy</a> |{' '}
-            <a href="#" className="hover:text-white transition-colors">Terms of Service</a>
+            <a href="/privacy" className="hover:text-white transition-colors">Privacy Policy</a> |{' '}
+            <a href="/terms" className="hover:text-white transition-colors">Terms of Service</a>
           </p>
           <p className="mt-2">
             *Prices and promotions subject to change. Commission may be earned from affiliate links.

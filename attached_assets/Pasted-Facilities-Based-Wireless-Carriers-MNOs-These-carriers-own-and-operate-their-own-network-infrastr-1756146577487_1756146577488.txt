@@ -1,0 +1,100 @@
+Facilities-Based Wireless Carriers (MNOs)
+
+These carriers own and operate their own network infrastructure:
+
+Verizon – Offers national coverage, including 5G and LTE 
+WhistleOut
++3
+Wikipedia
++3
+CompareCellular.com
++3
+Navi
++1
+
+T‑Mobile US – Includes Metro by T‑Mobile, Mint Mobile, Ultra Mobile 
+Wikipedia
++4
+Wikipedia
++4
+Wikipedia
++4
+
+AT&T Mobility – Includes Cricket Wireless and FirstNet
+
+Boost Mobile – Owned by EchoStar Corporation (includes Gen Mobile and Ting Mobile)
+
+U.S. Cellular – Regional provider with roaming agreements for broader coverage 
+Wikipedia
++9
+CompareCellular.com
++9
+Navi
++9
+
+Other regional facilities-based operators include:
+
+Appalachian Wireless, GCI Wireless, Bug Tussel Wireless, C Spire, Cellcom, Carolina West Wireless, and many more across states like Alaska, Hawaii, Wisconsin, Mississippi, Texas, Colorado, and beyond 
+Wikipedia
+
+Mobile Virtual Network Operators (MVNOs)
+
+These carriers lease network access from the major MNOs and offer their own branded services:
+
+Notable MVNOs:
+
+Cricket Wireless (AT&T) 
+CompareCellular.com
++1
+Wikipedia
++2
+SMS Tsunami Warning
++2
+
+Mint Mobile (T-Mobile) 
+SMS Tsunami Warning
++4
+Wikipedia
++4
+CompareCellular.com
++4
+
+Ultra Mobile (T-Mobile)
+
+Metro by T-Mobile
+
+Tello Mobile (T-Mobile)
+
+Consumer Cellular (uses AT&T, T-Mobile; new activations on AT&T as of 2024)
+
+TracFone, Total Wireless (own brands using multiple host networks)
+
+Sample of other MVNOs (by host network affiliation) from CompareCellular:
+
+Affinity Cellular (Verizon)
+
+Boost Mobile (Sprint)
+
+Cricket Wireless (AT&T)
+
+Google Fi (Sprint, T-Mobile, U.S. Cellular)
+
+Metro by T-Mobile (T-Mobile)
+
+Mint Mobile (T-Mobile)
+
+Spectrum Mobile (Verizon)
+
+Visible (Verizon)
+
+Xfinity Mobile (Verizon)
+
+Consumer Cellular (AT&T, T-Mobile)
+
+and many more like Republic Wireless, Straight Talk, Total Wireless, etc.
+
+Quick Snapshot
+Category	Examples
+Major Facilities-Based MNOs	Verizon, T-Mobile US, AT&T Mobility, Boost Mobile, U.S. Cellular
+Regional Facilities-Based Carriers	Appalachian Wireless, GCI Wireless, C Spire, Bug Tussel Wireless, etc.
+MVNOs (Leased Access)	Cricket, Mint Mobile, Metro by T-Mobile, Consumer Cellular, TracFone, Visible, Google Fi, and many more

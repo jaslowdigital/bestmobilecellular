@@ -40,7 +40,7 @@ export default function Plans() {
       <main className="py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h1 className="text-4xl font-bold mb-4">All Wireless Plans</h1>
+            <h1 className="text-4xl font-bold mb-4">The Best Mobile Cellular Plans</h1>
             <p className="text-xl text-slate-300">
               Compare plans from over 50 carriers to find your perfect match
             </p>

@@ -10,7 +10,7 @@ export default function Compare() {
       <main className="py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h1 className="text-4xl font-bold mb-4">Plan Comparison Tool</h1>
+            <h1 className="text-4xl font-bold mb-4">Compare The Best Mobile Cellular Plans</h1>
             <p className="text-xl text-slate-300">
               Compare wireless plans side-by-side to find the best value for your needs
             </p>

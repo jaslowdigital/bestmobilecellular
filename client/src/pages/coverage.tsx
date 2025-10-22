@@ -10,7 +10,7 @@ export default function Coverage() {
       <main className="py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h1 className="text-4xl font-bold mb-4">Network Coverage Checker</h1>
+            <h1 className="text-4xl font-bold mb-4">Coverage Checker for The Best Mobile Cellular Plans</h1>
             <p className="text-xl text-slate-300">
               Check network coverage quality in your area before choosing a plan
             </p>

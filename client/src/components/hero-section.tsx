@@ -37,8 +37,8 @@ export default function HeroSection() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
         <div className="text-center">
           <h1 className="text-4xl md:text-6xl font-bold mb-6">
-            Find the <span className="text-electric">Cheapest</span><br />
-            Wireless Plans of <span className="text-cyan-400">2025</span>
+            The <span className="text-electric">Best Mobile Cellular Plans</span><br />
+            Find the <span className="text-cyan-400">Cheapest Plans</span> of 2025
           </h1>
           <p className="text-xl text-slate-300 mb-8 max-w-3xl mx-auto">
             Compare 100+ wireless plans from major carriers and MVNOs. Save up to $1,200/year with plans starting at{' '}

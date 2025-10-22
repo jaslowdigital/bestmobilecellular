@@ -1,8 +1,8 @@
-# WirelessCracked - Wireless Plan Comparison Platform
+# Best Mobile Cellular - Wireless Plan Comparison Platform
 
 ## Overview
 
-WirelessCracked is a comprehensive wireless plan comparison platform that helps users find the cheapest wireless plans from over 50 carriers nationwide. The application aggregates data from major carriers (MNOs) and Mobile Virtual Network Operators (MVNOs) to provide users with detailed plan comparisons, coverage information, and affiliate-driven recommendations. Users can filter plans by price, data amount, network type, and carrier characteristics to find optimal wireless solutions.
+Best Mobile Cellular is a comprehensive wireless plan comparison platform that helps users find the cheapest wireless plans from over 50 carriers nationwide. The application aggregates data from major carriers (MNOs) and Mobile Virtual Network Operators (MVNOs) to provide users with detailed plan comparisons, coverage information, and affiliate-driven recommendations. Users can filter plans by price, data amount, network type, and carrier characteristics to find optimal wireless solutions.
 
 ## User Preferences
 

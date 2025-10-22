@@ -14,7 +14,7 @@ export default function Privacy() {
             <div>
               <p className="text-sm text-slate-400 mb-4">Last updated: {new Date().toLocaleDateString()}</p>
               <p className="mb-4">
-                At WirelessCracked, we are committed to protecting your privacy and ensuring the security 
+                At Best Mobile Cellular, we are committed to protecting your privacy and ensuring the security 
                 of your personal information. This Privacy Policy explains how we collect, use, and protect 
                 your information when you use our website.
               </p>
@@ -118,7 +118,7 @@ export default function Privacy() {
               </p>
               <div className="bg-slate-800 p-4 rounded-lg">
                 <p>
-                  Email: <a href="mailto:privacy@wirelesscracked.com" className="text-electric hover:underline">privacy@wirelesscracked.com</a>
+                  Email: <a href="mailto:privacy@bestmobilecellular.com" className="text-electric hover:underline">privacy@bestmobilecellular.com</a>
                 </p>
               </div>
             </div>

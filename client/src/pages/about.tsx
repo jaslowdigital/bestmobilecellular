@@ -8,13 +8,13 @@ export default function About() {
       
       <main className="py-16">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h1 className="text-4xl font-bold mb-8">About WirelessCracked</h1>
+          <h1 className="text-4xl font-bold mb-8">About Best Mobile Cellular</h1>
           
           <div className="prose prose-lg text-slate-300 max-w-none">
             <div className="mb-8">
               <h2 className="text-2xl font-bold text-white mb-4">Our Mission</h2>
               <p className="mb-4">
-                At WirelessCracked, we believe everyone deserves access to affordable wireless service without 
+                At Best Mobile Cellular, we believe everyone deserves access to affordable wireless service without 
                 compromising on quality. Our mission is to help consumers navigate the complex world of wireless 
                 plans by providing transparent, unbiased comparisons of over 50 carriers nationwide.
               </p>

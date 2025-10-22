@@ -5,7 +5,7 @@ export default function Footer() {
         <div className="grid md:grid-cols-4 gap-8">
           <div>
             <h3 className="text-lg font-semibold mb-4">
-              <i className="fas fa-signal mr-2 text-electric"></i>WirelessCracked
+              <i className="fas fa-signal mr-2 text-electric"></i>Best Mobile Cellular
             </h3>
             <p className="text-slate-400 text-sm">
               Your trusted source for finding the cheapest wireless plans from over 50 carriers nationwide.
@@ -73,7 +73,7 @@ export default function Footer() {
         </div>
         <div className="border-t border-slate-700 mt-8 pt-8 text-center text-sm text-slate-400">
           <p>
-            &copy; 2025 WirelessCracked.com. All rights reserved. |{' '}
+            &copy; 2025 bestmobilecellular.com. All rights reserved. |{' '}
             <a href="/privacy" className="hover:text-white transition-colors">Privacy Policy</a> |{' '}
             <a href="/terms" className="hover:text-white transition-colors">Terms of Service</a>
           </p>

@@ -14,7 +14,7 @@ export default function Terms() {
             <div>
               <p className="text-sm text-slate-400 mb-4">Last updated: {new Date().toLocaleDateString()}</p>
               <p className="mb-4">
-                Welcome to WirelessCracked. These Terms of Service ("Terms") govern your use of our 
+                Welcome to Best Mobile Cellular. These Terms of Service ("Terms") govern your use of our 
                 website and services. By using our website, you agree to these Terms.
               </p>
             </div>
@@ -22,7 +22,7 @@ export default function Terms() {
             <div>
               <h2 className="text-2xl font-bold text-white mb-4">Acceptance of Terms</h2>
               <p className="mb-4">
-                By accessing and using WirelessCracked, you accept and agree to be bound by these 
+                By accessing and using Best Mobile Cellular, you accept and agree to be bound by these 
                 Terms and our Privacy Policy. If you do not agree to these Terms, you should not 
                 use our services.
               </p>
@@ -31,7 +31,7 @@ export default function Terms() {
             <div>
               <h2 className="text-2xl font-bold text-white mb-4">Description of Service</h2>
               <p className="mb-4">
-                WirelessCracked is a comparison platform that helps users find and compare wireless 
+                Best Mobile Cellular is a comparison platform that helps users find and compare wireless 
                 plans from various carriers. We provide information, reviews, and links to carrier 
                 websites but do not sell wireless services directly.
               </p>
@@ -72,7 +72,7 @@ export default function Terms() {
               <h2 className="text-2xl font-bold text-white mb-4">Intellectual Property</h2>
               <p className="mb-4">
                 The content on our website, including text, graphics, logos, and software, is 
-                owned by WirelessCracked and protected by copyright and other intellectual 
+                owned by Best Mobile Cellular and protected by copyright and other intellectual 
                 property laws. You may not reproduce, distribute, or create derivative works 
                 without our written permission.
               </p>
@@ -90,7 +90,7 @@ export default function Terms() {
             <div>
               <h2 className="text-2xl font-bold text-white mb-4">Limitation of Liability</h2>
               <p className="mb-4">
-                To the maximum extent permitted by law, WirelessCracked shall not be liable for 
+                To the maximum extent permitted by law, Best Mobile Cellular shall not be liable for 
                 any indirect, incidental, special, consequential, or punitive damages, or any 
                 loss of profits or revenues, whether incurred directly or indirectly, or any 
                 loss of data, use, goodwill, or other intangible losses.
@@ -139,7 +139,7 @@ export default function Terms() {
               </p>
               <div className="bg-slate-800 p-4 rounded-lg">
                 <p>
-                  Email: <a href="mailto:legal@wirelesscracked.com" className="text-electric hover:underline">legal@wirelesscracked.com</a>
+                  Email: <a href="mailto:legal@bestmobilecellular.com" className="text-electric hover:underline">legal@bestmobilecellular.com</a>
                 </p>
               </div>
             </div>

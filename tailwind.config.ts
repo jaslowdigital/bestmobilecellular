@@ -61,7 +61,7 @@ export default {
           border: "var(--sidebar-border)",
           ring: "var(--sidebar-ring)",
         },
-        // WirelessCracked custom colors
+        // Best Mobile Cellular custom colors
         navy: "var(--navy)",
         charcoal: "var(--charcoal)",
         electric: "var(--electric)",

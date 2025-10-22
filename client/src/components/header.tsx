@@ -9,7 +9,7 @@ export default function Header() {
         <div className="flex justify-between items-center h-16">
           <div className="flex items-center">
             <h1 className="text-2xl font-bold text-electric">
-              <i className="fas fa-signal mr-2"></i>WirelessCracked
+              <i className="fas fa-signal mr-2"></i>Best Mobile Cellular
             </h1>
             <span className="ml-2 text-sm text-slate-400">Find the cheapest plans</span>
           </div>

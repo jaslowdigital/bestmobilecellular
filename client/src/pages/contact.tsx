@@ -133,10 +133,10 @@ export default function Contact() {
                     For general inquiries and support questions
                   </p>
                   <a 
-                    href="mailto:support@wirelesscracked.com" 
+                    href="mailto:support@bestmobilecellular.com" 
                     className="text-electric hover:underline"
                   >
-                    support@wirelesscracked.com
+                    support@bestmobilecellular.com
                   </a>
                 </div>
 
@@ -148,10 +148,10 @@ export default function Contact() {
                     For partnerships and business opportunities
                   </p>
                   <a 
-                    href="mailto:business@wirelesscracked.com" 
+                    href="mailto:business@bestmobilecellular.com" 
                     className="text-electric hover:underline"
                   >
-                    business@wirelesscracked.com
+                    business@bestmobilecellular.com
                   </a>
                 </div>
 
